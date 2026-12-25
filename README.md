@@ -1,0 +1,3 @@
+# Glowne
+
+Repozytorium Andrzeja Kulpy.
